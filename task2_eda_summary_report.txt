@@ -1,0 +1,19 @@
+======================================================================
+DATA ANALYTICS INTERNSHIP: TASK 2 EDA SUMMARY REPORT
+======================================================================
+
+1. DATASET METRICS:
+- Total Cleaned Transactions: 524,878
+- Distinct Product Catalog  : 4,015 items
+- Customer Base             : 4,339 unique IDs
+
+2. KEY FINDINGS & ANSWERS:
+- Peak Sales Period: November 2011 generated £1.50M in sales due to Q4 holiday retail preparation.
+- Domestic vs International: The United Kingdom constitutes ~84% of total turnover, followed by Netherlands, Ireland, Germany, and France.
+- Top Revenue Drivers: "Regency Cakestand 3 Tier" and "Paper Craft , Little Birdie" generated the highest cumulative revenue.
+- Transaction Characteristics: Mean order transaction value is £472 across retail orders.
+
+3. RECOMMENDATIONS:
+- Stock optimization should focus heavily on high-demand items in Q3 ahead of the Q4 spike.
+- Target marketing campaigns in key European expansion markets (Netherlands, Germany).
+======================================================================
